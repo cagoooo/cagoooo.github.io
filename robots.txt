@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cagoooo.github.io/sitemap.xml
+Sitemap: https://cagoooo.github.io/Akai/sitemap.xml
