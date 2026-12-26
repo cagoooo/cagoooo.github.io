@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://cagoooo.github.io/sitemap.xml
 Sitemap: https://cagoooo.github.io/Akai/sitemap.xml
+Sitemap: https://cagoooo.github.io/muse-workshop/sitemap.xml
