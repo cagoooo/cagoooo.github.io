@@ -9,3 +9,5 @@ Sitemap: https://cagoooo.github.io/tw-school-gongwen-autofill/sitemap.xml
 Sitemap: https://cagoooo.github.io/exam-format-app/sitemap.xml
 Sitemap: https://cagoooo.github.io/comments/sitemap.xml
 Sitemap: https://cagoooo.github.io/counseling/sitemap.xml
+
+Sitemap: https://cagoooo.github.io/sitemap-index.xml
