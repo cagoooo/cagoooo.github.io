@@ -6,3 +6,6 @@ Sitemap: https://cagoooo.github.io/Akai/sitemap.xml
 Sitemap: https://cagoooo.github.io/muse-workshop/sitemap.xml
 Sitemap: https://cagoooo.github.io/class/sitemap.xml
 Sitemap: https://cagoooo.github.io/tw-school-gongwen-autofill/sitemap.xml
+Sitemap: https://cagoooo.github.io/exam-format-app/sitemap.xml
+Sitemap: https://cagoooo.github.io/comments/sitemap.xml
+Sitemap: https://cagoooo.github.io/counseling/sitemap.xml
