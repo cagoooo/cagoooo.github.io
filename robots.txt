@@ -4,3 +4,5 @@ Allow: /
 Sitemap: https://cagoooo.github.io/sitemap.xml
 Sitemap: https://cagoooo.github.io/Akai/sitemap.xml
 Sitemap: https://cagoooo.github.io/muse-workshop/sitemap.xml
+Sitemap: https://cagoooo.github.io/class/sitemap.xml
+Sitemap: https://cagoooo.github.io/tw-school-gongwen-autofill/sitemap.xml
