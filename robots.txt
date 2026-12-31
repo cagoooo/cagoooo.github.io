@@ -9,5 +9,15 @@ Sitemap: https://cagoooo.github.io/tw-school-gongwen-autofill/sitemap.xml
 Sitemap: https://cagoooo.github.io/exam-format-app/sitemap.xml
 Sitemap: https://cagoooo.github.io/comments/sitemap.xml
 Sitemap: https://cagoooo.github.io/counseling/sitemap.xml
+Sitemap: https://cagoooo.github.io/Phonics/sitemap.xml
+Sitemap: https://cagoooo.github.io/HakkaPhonics/sitemap.xml
+Sitemap: https://cagoooo.github.io/TaigiPhonics/sitemap.xml
+Sitemap: https://cagoooo.github.io/chrome-webstore-publish-skill/sitemap.xml
+Sitemap: https://cagoooo.github.io/Message/sitemap.xml
+Sitemap: https://cagoooo.github.io/typeEN/sitemap.xml
+Sitemap: https://cagoooo.github.io/typeCC/sitemap.xml
+Sitemap: https://cagoooo.github.io/it-cockpit/sitemap.xml
+Sitemap: https://cagoooo.github.io/schedule/sitemap.xml
+Sitemap: https://cagoooo.github.io/vote/sitemap.xml
 
 Sitemap: https://cagoooo.github.io/sitemap-index.xml
