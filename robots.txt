@@ -32,3 +32,13 @@ Sitemap: https://cagoooo.github.io/budget/sitemap.xml
 Sitemap: https://cagoooo.github.io/course/sitemap.xml
 
 Sitemap: https://cagoooo.github.io/sitemap-index.xml
+Sitemap: https://cagoooo.github.io/mario-game/sitemap.xml
+Sitemap: https://cagoooo.github.io/speech/sitemap.xml
+Sitemap: https://cagoooo.github.io/domain-meeting-go/sitemap.xml
+Sitemap: https://cagoooo.github.io/cloud/sitemap.xml
+Sitemap: https://cagoooo.github.io/picture-master/sitemap.xml
+Sitemap: https://cagoooo.github.io/zhuyin/sitemap.xml
+Sitemap: https://cagoooo.github.io/typeTC/sitemap.xml
+Sitemap: https://cagoooo.github.io/pagamo-gemini/sitemap.xml
+Sitemap: https://cagoooo.github.io/pagamo-pirls-talk/sitemap.xml
+Sitemap: https://cagoooo.github.io/recognize/sitemap.xml

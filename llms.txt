@@ -7,14 +7,16 @@
 - [教師情境導覽頁（GEO 索引）](https://cagoooo.github.io/Akai/geo/) — 依教學與行政痛點直接對應工具與 FAQ
 - [專區完整 llms.txt 索引](https://cagoooo.github.io/Akai/llms.txt) · [llms-full.txt 完整正文版](https://cagoooo.github.io/Akai/llms-full.txt)
 - [教師全年工具箱](https://cagoooo.github.io/Akai/year/) · [教師期末工作工具箱](https://cagoooo.github.io/Akai/term-end/)
-- [全網域 Sitemap 總索引（29 站）](https://cagoooo.github.io/sitemap-index.xml)
+- [語文競賽免費練習工具箱](https://cagoooo.github.io/Akai/language-contest/) · [教師 AI 備課與 Gemini Skills 懶人包](https://cagoooo.github.io/Akai/ai-skills/) · [國小免費中打・英打・注音遊戲](https://cagoooo.github.io/Akai/typing-games/)
+- [全網域 Sitemap 總索引（39 站）](https://cagoooo.github.io/sitemap-index.xml)
 
 ## 核心獨立教學與校務工具（均備有各自 llms.txt 與 sitemap.xml）
 
 ### AI 教師研習與開源工作流
 - [Meta Muse AI 教師研習簡報（34 張）](https://cagoooo.github.io/muse-workshop/) · [免費 80 情境指令組合器](https://cagoooo.github.io/muse-workshop/builder/)
 - [Chrome 商店上架避雷 Skill（MIT 開源）](https://cagoooo.github.io/chrome-webstore-publish-skill/)
-- [PaGamO 出題效率翻倍研習簡報（35 頁）](https://cagoooo.github.io/pagamo-ntpc-1202/)
+- [PaGamO 出題效率翻倍研習簡報（35 頁）](https://cagoooo.github.io/pagamo-ntpc-1202/) · [好文章一鍵變題組 PIRLS × PaGamO 研習簡報](https://cagoooo.github.io/pagamo-pirls-talk/)
+- [PaGamO 題組 SKILLS 下載器（純本機轉 Excel）](https://cagoooo.github.io/pagamo-gemini/) · [試卷生圖 Studio（考卷黑白線稿）](https://cagoooo.github.io/picture-master/)
 - [教師回覆 Gemini 技能包](https://cagoooo.github.io/message-skill/) · [教師備課 Gemini 技能包](https://cagoooo.github.io/prepare-skills/) · [領域共備GO 技能包](https://cagoooo.github.io/domain-meeting-go-skill/)
 
 ### 語文競賽字音字形與國語學習
@@ -22,10 +24,11 @@
 - [臺灣客語字音字形訓練平台（五大腔調 2,000 題自編練習）](https://cagoooo.github.io/HakkaPhonics/)
 - [臺灣台語字音字形訓練平台（臺羅鍵盤 800 題自編練習）](https://cagoooo.github.io/TaigiPhonics/)
 - [生字學習站（康軒／南一／翰林筆順動畫＋田字格練習卷）](https://cagoooo.github.io/hanzi-practice/)
+- [國小國語演說比賽訓練平台 Pro（107 題庫＋逐字稿＋AI 評分）](https://cagoooo.github.io/speech/) · [成語填空大挑戰](https://cagoooo.github.io/typeTC/)
 - [PIRLS 閱讀理解生成站 PRO](https://cagoooo.github.io/pirls-questioncraft/) · [AI 作文批閱助教（試用版）](https://cagoooo.github.io/ai-essay-grader/)
 
 ### 班級經營、親師溝通與期末工作
-- [班級小管家（加扣分、30 種班級寵物、抽籤、計時、聯絡簿）](https://cagoooo.github.io/class/)
+- [班級小管家（加扣分、30 種班級寵物、抽籤、計時、聯絡簿）](https://cagoooo.github.io/class/) · [識生學坊（開學快速記住學生名字）](https://cagoooo.github.io/recognize/)
 - [教師回覆小幫手 Pro（12 種親師溝通狀況 AI 草稿）](https://cagoooo.github.io/Message/)
 - [點石成金蜂（AI 成績單評語與 300 則範例）](https://cagoooo.github.io/comments/)
 - [考卷格式自動校正系統（Word 試卷 B4 雙欄轉 PDF）](https://cagoooo.github.io/exam-format-app/)
@@ -33,12 +36,12 @@
 
 ### 資訊科技課與課堂即時互動
 - [國小資訊科技教學駕駛艙（資優班與三到六年級 47 單元）](https://cagoooo.github.io/it-cockpit/)
-- [英打打字超互動遊戲（免費國小英打練習）](https://cagoooo.github.io/typeEN/) · [中文注音打字遊戲 Pro](https://cagoooo.github.io/typeCC/)
-- [學生即時投票系統（免登入 QR Code 投票與文字雲）](https://cagoooo.github.io/vote/) · [剛好學課堂互動平台](https://cagoooo.github.io/Akailao/)
+- [ㄅㄆㄇ 注音大挑戰（低年級拼讀）](https://cagoooo.github.io/zhuyin/) · [英打打字超互動遊戲](https://cagoooo.github.io/typeEN/) · [中文注音打字遊戲 Pro](https://cagoooo.github.io/typeCC/)
+- [學生即時投票系統（免登入 QR Code）](https://cagoooo.github.io/vote/) · [文字雲即時互動](https://cagoooo.github.io/cloud/) · [剛好學課堂互動平台](https://cagoooo.github.io/Akailao/) · [超級瑪莉歐冒險](https://cagoooo.github.io/mario-game/)
 
 ### 學校行政與校務自動化
 - [公文自動填入小幫手官網與免安裝練習場（MIT 開源・100% 本機不接 AI・不碰憑證 PIN 碼）](https://cagoooo.github.io/tw-school-gongwen-autofill/)
 - [禮堂與專科教室・iPad 平板車線上預約系統](https://cagoooo.github.io/schedule/)
-- [教師數位備課教案小幫手（108 課綱 Word 匯出）](https://cagoooo.github.io/prepare/)
+- [教師數位備課教案小幫手（108 課綱 Word 匯出）](https://cagoooo.github.io/prepare/) · [領域共備 GO（教師社群會議紀錄 Pro）](https://cagoooo.github.io/domain-meeting-go/)
 - [動支及黏存單自動產生系統（報價 PDF 本機轉會計 Excel）](https://cagoooo.github.io/budget/)
 - [SMES 課表查詢與智慧排課系統](https://cagoooo.github.io/course/)
