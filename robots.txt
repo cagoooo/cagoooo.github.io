@@ -19,5 +19,16 @@ Sitemap: https://cagoooo.github.io/typeCC/sitemap.xml
 Sitemap: https://cagoooo.github.io/it-cockpit/sitemap.xml
 Sitemap: https://cagoooo.github.io/schedule/sitemap.xml
 Sitemap: https://cagoooo.github.io/vote/sitemap.xml
+Sitemap: https://cagoooo.github.io/hanzi-practice/sitemap.xml
+Sitemap: https://cagoooo.github.io/message-skill/sitemap.xml
+Sitemap: https://cagoooo.github.io/prepare-skills/sitemap.xml
+Sitemap: https://cagoooo.github.io/domain-meeting-go-skill/sitemap.xml
+Sitemap: https://cagoooo.github.io/ai-essay-grader/sitemap.xml
+Sitemap: https://cagoooo.github.io/pirls-questioncraft/sitemap.xml
+Sitemap: https://cagoooo.github.io/Akailao/sitemap.xml
+Sitemap: https://cagoooo.github.io/pagamo-ntpc-1202/sitemap.xml
+Sitemap: https://cagoooo.github.io/prepare/sitemap.xml
+Sitemap: https://cagoooo.github.io/budget/sitemap.xml
+Sitemap: https://cagoooo.github.io/course/sitemap.xml
 
 Sitemap: https://cagoooo.github.io/sitemap-index.xml
