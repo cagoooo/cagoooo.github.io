@@ -74,3 +74,15 @@ Sitemap: https://cagoooo.github.io/Shoot/sitemap.xml
 Sitemap: https://cagoooo.github.io/ocean-detective-quiz/sitemap.xml
 Sitemap: https://cagoooo.github.io/email/sitemap.xml
 Sitemap: https://cagoooo.github.io/ink-dragon-runner/sitemap.xml
+Sitemap: https://cagoooo.github.io/form/sitemap.xml
+Sitemap: https://cagoooo.github.io/words/sitemap.xml
+Sitemap: https://cagoooo.github.io/TieTu/sitemap.xml
+Sitemap: https://cagoooo.github.io/storytell/sitemap.xml
+Sitemap: https://cagoooo.github.io/PlayRight/sitemap.xml
+Sitemap: https://cagoooo.github.io/twinkle-hub-guide/sitemap.xml
+Sitemap: https://cagoooo.github.io/taic-edu/sitemap.xml
+Sitemap: https://cagoooo.github.io/PhotoLibrary/sitemap.xml
+Sitemap: https://cagoooo.github.io/ncu-ai-agent-workshop-20260826/sitemap.xml
+Sitemap: https://cagoooo.github.io/ccu-ai-workshop/sitemap.xml
+Sitemap: https://cagoooo.github.io/moda-akai-briefing/sitemap.xml
+Sitemap: https://cagoooo.github.io/xianyu-minecraft/sitemap.xml
