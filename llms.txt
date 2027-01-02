@@ -8,7 +8,7 @@
 - [專區完整 llms.txt 索引](https://cagoooo.github.io/Akai/llms.txt) · [llms-full.txt 完整正文版](https://cagoooo.github.io/Akai/llms-full.txt)
 - [教師全年工具箱](https://cagoooo.github.io/Akai/year/) · [教師期末工作工具箱](https://cagoooo.github.io/Akai/term-end/)
 - [語文競賽免費練習工具箱](https://cagoooo.github.io/Akai/language-contest/) · [教師 AI 備課與 Gemini Skills 懶人包](https://cagoooo.github.io/Akai/ai-skills/) · [國小免費中打・英打・注音遊戲](https://cagoooo.github.io/Akai/typing-games/)
-- [全網域 Sitemap 總索引（55 站）](https://cagoooo.github.io/sitemap-index.xml)
+- [全網域 Sitemap 總索引（71 站）](https://cagoooo.github.io/sitemap-index.xml)
 
 ## 核心獨立教學與校務工具（均備有各自 llms.txt 與 sitemap.xml）
 
@@ -26,23 +26,27 @@
 - [臺灣台語字音字形訓練平台（臺羅鍵盤 800 題自編練習）](https://cagoooo.github.io/TaigiPhonics/)
 - [生字學習站（康軒／南一／翰林筆順動畫＋田字格練習卷）](https://cagoooo.github.io/hanzi-practice/)
 - [國小國語演說比賽訓練平台 Pro（107 題庫＋逐字稿＋AI 評分）](https://cagoooo.github.io/speech/) · [成語填空大挑戰](https://cagoooo.github.io/typeTC/)
-- [PIRLS 閱讀理解生成站 PRO](https://cagoooo.github.io/pirls-questioncraft/) · [AI 作文批閱助教（試用版）](https://cagoooo.github.io/ai-essay-grader/)
+- [PIRLS 閱讀理解生成站 PRO](https://cagoooo.github.io/pirls-questioncraft/) · [AI 作文批閱助教（試用版）](https://cagoooo.github.io/ai-essay-grader/) · [5W1H 靈感發射器 PRO（AI 看圖編故事與六格寫作發想）](https://cagoooo.github.io/Aura/)
+- [字戰星河（全漢字橫向捲軸射擊遊戲・78 種漢字敵機圖鑑）](https://cagoooo.github.io/zizhan-xinghe/)
 
 ### 國小數學心算、英語單字與互動學習
 - [數學 × 活魚大作戰（夜市撈金魚 3D 九九乘法與四則心算 PK）](https://cagoooo.github.io/math-fish/) · [萌獸數學道館（加減乘除即時對戰）](https://cagoooo.github.io/Poke/)
-- [兒童英語單字大冒險（AI 拍照識字・語音朗讀・全班對戰）](https://cagoooo.github.io/Word-Wiz-Kids/)
-- [MBTI 校園奇遇記（47 場景 16 型人格＋SEL 互動 RPG 測驗）](https://cagoooo.github.io/MBTI/)
+- [兒童英語單字大冒險（AI 拍照識字・語音朗讀・全班對戰）](https://cagoooo.github.io/Word-Wiz-Kids/) · [簡譜節拍節奏大師（國小音樂課 7 鍵 Do Re Mi 太鼓節奏遊戲）](https://cagoooo.github.io/music/)
+- [走讀魚鄉 PaperWorld（石門水庫 3D 紙雕分齡走讀世界・33 個景點）](https://cagoooo.github.io/PaperWorld/) · [能源知識王（國小六年級能源閱讀理解・Word 學習單與 106 題庫）](https://cagoooo.github.io/energy-knowledge-king/)
+- [海洋小偵探，猜猜我是誰？（小管／花枝／軟絲／透抽／章魚辨識觀察站）](https://cagoooo.github.io/ocean-detective-quiz/) · [SDGs 地球守護隊：能量大作戰（九大環境永續冒險遊戲）](https://cagoooo.github.io/Shoot/)
+- [MBTI 校園奇遇記（47 場景 16 型人格＋SEL 互動 RPG 測驗）](https://cagoooo.github.io/MBTI/) · [仙人掌大逃亡：奔跑吧小墨龍（東方水墨風無盡跑酷）](https://cagoooo.github.io/ink-dragon-runner/)
 
 ### 班級經營、親師溝通與期末工作
 - [班級小管家（加扣分、30 種班級寵物、抽籤、計時、聯絡簿）](https://cagoooo.github.io/class/) · [教室小幫手（32 個免登入離線班級經營小工具）](https://cagoooo.github.io/coolclass/) · [識生學坊（開學快速記住學生名字）](https://cagoooo.github.io/recognize/)
-- [兒童臉部隱私保護工具（100% 本機 AI 人臉自動打碼與批次 ZIP）](https://cagoooo.github.io/child-face-privacy/)
+- [兒童臉部隱私保護工具（100% 本機 AI 人臉自動打碼與批次 ZIP）](https://cagoooo.github.io/child-face-privacy/) · [手作課程照片影片作品上傳平台（Google Drive 班級分流入口）](https://cagoooo.github.io/files/)
 - [教師回覆小幫手 Pro（12 種親師溝通狀況 AI 草稿）](https://cagoooo.github.io/Message/)
 - [點石成金蜂（AI 成績單評語與 300 則範例）](https://cagoooo.github.io/comments/)
 - [考卷格式自動校正系統（Word 試卷 B4 雙欄轉 PDF）](https://cagoooo.github.io/exam-format-app/)
 - [輔導紀錄小幫手（去識別化草稿與期末補登）](https://cagoooo.github.io/counseling/)
 
 ### 資訊科技課與課堂即時互動
-- [國小資訊科技教學駕駛艙（資優班與三到六年級 47 單元）](https://cagoooo.github.io/it-cockpit/)
+- [國小資訊科技教學駕駛艙（資優班與三到六年級 47 單元）](https://cagoooo.github.io/it-cockpit/) · [資訊科技駕駛艙：答題快打對戰遊戲（AI 與同桌雙人對決）](https://cagoooo.github.io/smes-it-quiz-battle/)
+- [資安特攻隊：釣魚郵件偵蒐（反詐騙五看口訣實戰闖關）](https://cagoooo.github.io/security-squad-cockpit/) · [Email 帳密記憶遊樂園（學校信箱格式與密碼強度練習）](https://cagoooo.github.io/email/)
 - [ㄅㄆㄇ 注音大挑戰（低年級拼讀）](https://cagoooo.github.io/zhuyin/) · [英打打字超互動遊戲](https://cagoooo.github.io/typeEN/) · [中文注音打字遊戲 Pro](https://cagoooo.github.io/typeCC/)
 - [學生即時投票系統（免登入 QR Code）](https://cagoooo.github.io/vote/) · [文字雲即時互動](https://cagoooo.github.io/cloud/) · [剛好學課堂互動平台](https://cagoooo.github.io/Akailao/) · [超級瑪莉歐冒險](https://cagoooo.github.io/mario-game/)
 
@@ -50,7 +54,9 @@
 - [公文自動填入小幫手官網與免安裝練習場（MIT 開源・100% 本機不接 AI・不碰憑證 PIN 碼）](https://cagoooo.github.io/tw-school-gongwen-autofill/)
 - [校網遷移與 AA 無障礙實作操作台（12 步驟送審清單與色彩對比檢查）](https://cagoooo.github.io/school-web-migration-playbook/)
 - [桃園市 115 學年度國小課程計畫 AI 審查工具](https://cagoooo.github.io/curriculum/) · [桃園市 115 學年度國中課程計畫 AI 審查工具](https://cagoooo.github.io/JHScurriculum/)
-- [本土語分班配對系統（100% 本機更新 5 語別 16 族 7 國名單）](https://cagoooo.github.io/local/) · [學生肖像使用授權同意書線上簽名系統](https://cagoooo.github.io/signature/)
+- [本土語分班配對系統（100% 本機更新 5 語別 16 族 7 國名單）](https://cagoooo.github.io/local/) · [學生教育雲帳號更新工具（OpenID 帳密總表比對與防撞號）](https://cagoooo.github.io/edu-cloud-updater/)
+- [學生名單校對平台（班級座號姓名錯漏字交叉比對）](https://cagoooo.github.io/student-list-checker/) · [國小期中考成績篩選工具（國英數前 X%／前 N 名自動篩選）](https://cagoooo.github.io/filter/)
+- [學生肖像使用授權同意書線上簽名系統](https://cagoooo.github.io/signature/) · [教室資訊設備盤點系統（AI 拍照辨識銘牌與離線盤點）](https://cagoooo.github.io/smes-inventory/)
 - [智慧校園報修系統（互動平面圖點選報修＋LINE 即時通知）](https://cagoooo.github.io/repair/) · [校園點餐系統（園遊會三端同步點餐叫號）](https://cagoooo.github.io/vendor/)
 - [自治小市長即時計票監票系統（五畫面全校同步開票）](https://cagoooo.github.io/Little-Mayer/)
 - [禮堂與專科教室・iPad 平板車線上預約系統](https://cagoooo.github.io/schedule/)
